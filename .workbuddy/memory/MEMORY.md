@@ -37,6 +37,13 @@ W1 GitHub 仓库≥10 commit / jar 命令行 java -jar 跑通 / 6 个 RESTful �
 - 例外：路线图存档与记忆文件放 `.workbuddy/memory/reference/`；进度台账放 `C:/Users/Songyj/WorkBuddy/2026-11-18-21-54-27/study-progress.md`。
 - 历史遗留：W1 接口设计模板最初写在 `docs/api-design.md`，后续同类文档一律直接进 `Notes/`。
 
+## 计划调整（2026-12-01 用户决定，长期有效）
+- 用户要求跳过 W2 整块，**直接进 W3 Java 基础**。处理口径：W3 内容提前到 12-01 起、6 天收（12-06），12-07 起接 W4；**日历周次与里程碑一律不动**，等于全程多一周缓冲。
+- **Linux 不整块删**（保底四件事之一，W16 Docker/Nginx 要用），降为每天 15 分钟碎片，完成 W2 四件事验收：建目录 / 搜内容 / 杀进程 / 改文件。
+- **Maven/jar 欠账暂挂至 W9**（MyBatis 前必须过），不再每日阻塞；W1 验收结论 2/3，连续未过 1 周。
+- **W3 改为完整版从零学（2026-12-01 晚用户明确要求："不同意，我要从头开始学，我现在不会了都"）**：不压缩、不跳过变量/数据类型/流程控制入门。顺序：D1 变量与基本类型 → D2 运算符 + if/switch → D3 循环 + break/continue → D4 数组 → D5 方法 + 手写排序 → D6 三个控制台程序收尾。仍 12-06 收、12-07 接 W4，每天 150 行 push。
+- 教训：不要凭"曾经跑通过 demo"判断用户已掌握。用户 11 月写的 `W1/JavaBaseQuickDemo.java` 是照着做的填空级代码，不等于能独立写。此后默认从零讲、宁可重复。
+
 ## 当前状态（更新至 2026-11-23 晚）
 - 已具备：JDK17(Temurin 17.0.21)、Maven 3.9.9(C:\dev\maven, 阿里云镜像)、IDEA Community 2025.3、Git 笔记与仓库 README 已写、Java 语法基础 demo 已跑通（变量/if/for/数组/实体类/静态方法）。
 - W1 进展：Git commit 已达 10 次✅；6 条 RESTful 接口设计已完成✅（`docs/api-design.md`，Rookie 引号/username·password 已修正）。
